@@ -14,6 +14,7 @@ cd "$(dirname "$0")"
 
 GITHUB_USERNAME="ganidran"
 REPO_NAME="enrollama"
+# Full repo: https://github.com/ganidran/enrollama
 
 # Commit if there are uncommitted changes
 if ! git diff-index --quiet HEAD -- 2>/dev/null; then
