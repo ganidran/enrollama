@@ -1,0 +1,16 @@
+.DS_Store
+
+# EnroLlama — build output (rebuild with ./build.sh)
+EnroLlama/.build/
+EnroLlama/.swiftpm/
+EnroLlama/EnroLlama.app/
+EnroLlama/*.zip
+EnroLlama/*.dmg
+
+# Xcode / SPM (any subfolder)
+**/xcuserdata/
+**/DerivedData/
+*.xcodeproj/xcuserdata/
+
+# Temp
+**/_git_status.txt
