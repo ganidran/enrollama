@@ -2,7 +2,11 @@
   <img src="EnroLlama/Sources/Assets/Logo.png" alt="EnroLlama logo" width="200"/>
 </p>
 
+<div align="center">
+
 # EnroLlama
+
+</div>
 
 **GitHub:** [github.com/ganidran/enrollama](https://github.com/ganidran/enrollama)
 
