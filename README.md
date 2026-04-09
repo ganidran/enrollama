@@ -4,7 +4,7 @@
 
 <div align="center">
 
-# EnroLlama
+# EnroLlama (beta)
 
 </div>
 
